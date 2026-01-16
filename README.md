@@ -30,3 +30,44 @@ This allows the voice to sound calm, energetic, or neutral depending on the sent
 
 ## 📦 Project Structure
 
+affective-ai-voice/
+├── emotion_detector.py # Sentiment classifier
+├── voice_mapper.py # Emotion to speech logic
+├── tts_engine.py # TTS engine using pyttsx3
+├── main.py # Main program
+├── test_voice.py # Voice test script
+├── output.wav # Sample output audio
+├── requirements.txt # Python dependencies
+└── README.md # Project documentation
+
+
+---
+
+## 🛠️ Setup & Installation
+
+### 1️⃣ Clone the Repo
+```bash
+git clone https://github.com/Anuj85277/affective-ai-voice.git
+cd affective-ai-voice
+
+2️⃣ Install Dependencies
+pip install -r requirements.txt
+
+3️⃣ Run the Project
+python main.py
+
+
+You will be prompted to enter text. After entering it, the program will speak the text and save an audio file.
+
+🧪 Sample Inputs & Expected Behavior
+Input Text	Emotion	Voice Style
+“This is amazing news!”	Happy	Fast & energetic
+“Please fix this issue soon.”	Neutral	Calm professional
+“I’m very disappointed with this!”	Frustrated	Slow & calm
+🧠 Technical Details
+
+Sentiment Analysis: VADER (Valence Aware Dictionary)
+
+TTS Engine: pyttsx3 using Windows SAPI5 voice
+
+Emotion Mapping: Adjusts rate (speed) and volume proportionally
